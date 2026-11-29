@@ -142,6 +142,9 @@ export const GALLERY_TEXTURES_BASE = [
 
 export const GALLERY_TEXTURES_VERSIONED = [
     // Project cards
+    'knightfall',
+    'synthwave',
+    'arcadeverse',
     'monetuneprzod',
     'timberkittyprzod',
     'youngmultiprzod',
@@ -162,12 +165,20 @@ export const GALLERY_TEXTURES_VERSIONED = [
     'wordpresslogo',
 ];
 
+const GALLERY_CACHE_VERSION = {
+    knightfall: '?v=3',
+    synthwave: '?v=3',
+};
+
 export const GALLERY_TEXTURES = [
     ...GALLERY_TEXTURES_BASE,
-    ...GALLERY_TEXTURES_VERSIONED.flatMap(name => [
-        `/textures/gallery/${name}.webp`,
-        name === 'csslogo' ? `/textures/gallery/css3logo_painted.webp` : `/textures/gallery/${name}_painted.webp`
-    ])
+    ...GALLERY_TEXTURES_VERSIONED.flatMap(name => {
+        const suffix = GALLERY_CACHE_VERSION[name] || '';
+        return [
+            `/textures/gallery/${name}.webp${suffix}`,
+            name === 'csslogo' ? `/textures/gallery/css3logo_painted.webp` : `/textures/gallery/${name}_painted.webp${suffix}`
+        ];
+    })
 ];
 
 // Contact Room textures (loaded via useTexture / drei)

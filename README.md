@@ -23,6 +23,7 @@ An interactive 3D hand-drawn developer portfolio built with React, Vite, Three.j
 
 - **[Knightfall](https://knightfall-chess-zeta.vercel.app/)** ([GitHub](https://github.com/A-gent-47/knightfall-chess)) — Interactive chess platform featuring tactical puzzles, multi-difficulty bots with distinct playstyles, move-by-move mistake analysis, and custom themes.
 - **[SYNTHWAVE](https://synthwave-pied.vercel.app/)** ([GitHub](https://github.com/A-gent-47/SYNTHWAVE-)) — Interactive audio-reactive browser music visualizer with a retro synthwave aesthetic.
+- **[ARCADEVERSE](https://arcadeverse-nine.vercel.app/)** ([GitHub](https://github.com/A-gent-47/ARCADEVERSE)) — Futuristic retro-gaming web platform featuring 8 classic arcade machines, local progression, and instant-play browser experiences.
 - **KisanSetu (SIH 2026)** — Crop procurement and logistics platform built for Smart India Hackathon (`SIH26032`) with farmer registration, slot booking, live queue management, alerts, and payment tracking.
 - **Multi-Stage Smart Access & Automated Door System** — Energy-efficient DTI hardware prototype built with Arduino Mega using low-power standby, ultrasonic proximity detection, weight confirmation, and automated actuation.
 

@@ -32,6 +32,14 @@ const LOCAL_PROJECTS = [
         techStack: ['jslogo.webp', 'htmllogo.webp', 'csslogo.webp'],
     },
     {
+        title: 'ARCADEVERSE',
+        subtitle: 'Interactive Web Arcade • Live Web App',
+        url: 'https://arcadeverse-nine.vercel.app/',
+        githubUrl: 'https://github.com/A-gent-47/ARCADEVERSE',
+        description: 'Futuristic retro-gaming web platform featuring 8 classic arcade machines, local progression, and instant-play browser experiences.',
+        techStack: ['reactlogo.webp', 'jslogo.webp', 'tailwindlogo.webp', 'csslogo.webp'],
+    },
+    {
         title: 'KISANSETU (SIH 2026)',
         subtitle: 'Smart India Hackathon • SIH26032',
         url: null,
