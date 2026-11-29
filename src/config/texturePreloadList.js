@@ -201,8 +201,8 @@ export const ABOUT_TEXTURES = [
     '/textures/about/SOTDAYYOUNGMULTIORPETRON.webp',
     '/textures/about/SOTDAYYOUNGMULTIDESIGNNOMINESS.webp',
     // Journey islands
-    '/textures/about/uowyspa.webp',
-    '/textures/about/freelancewyspa.webp',
+    '/textures/about/uowyspa.webp?v=2',
+    '/textures/about/freelancewyspa.webp?v=2',
     // Skill balloons - large
     '/textures/about/reactduzybalon.webp',
     '/textures/about/reactduzybalon_painted.webp',

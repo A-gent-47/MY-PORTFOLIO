@@ -817,8 +817,8 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
     const freelanceRef = useRef();
 
     // Load textures
-    const uoTexture = useLoader(THREE.TextureLoader, '/textures/about/uowyspa.webp');
-    const freelanceTexture = useLoader(THREE.TextureLoader, '/textures/about/freelancewyspa.webp');
+    const uoTexture = useLoader(THREE.TextureLoader, '/textures/about/uowyspa.webp?v=2');
+    const freelanceTexture = useLoader(THREE.TextureLoader, '/textures/about/freelancewyspa.webp?v=2');
 
     // Texture settings
     uoTexture.colorSpace = THREE.SRGBColorSpace;
@@ -954,8 +954,9 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
                     />
                 </mesh>
                 <Text
-                    position={[0, -0.44, 0.1]}
-                    fontSize={0.22}
+                    position={[0.09, -0.55, 0.1]}
+                    fontSize={0.145}
+                    maxWidth={2.9}
                     color="#1a1a1a"
                     anchorX="center"
                     anchorY="middle"
@@ -964,18 +965,22 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
                     2026–2030
                 </Text>
                 <Text
-                    position={[0, -0.68, 0.1]}
-                    fontSize={0.2}
+                    position={[0.09, -0.78, 0.1]}
+                    fontSize={0.13}
+                    lineHeight={1.12}
+                    maxWidth={2.75}
+                    textAlign="center"
                     color="#1a1a1a"
                     anchorX="center"
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    Karnavati University (UIT)
+                    UnitedWorld Institute of Technology (UIT)
                 </Text>
                 <Text
-                    position={[0, -0.92, 0.1]}
-                    fontSize={0.145}
+                    position={[0.09, -1.03, 0.1]}
+                    fontSize={0.125}
+                    maxWidth={2.9}
                     color="#333333"
                     anchorX="center"
                     anchorY="middle"
